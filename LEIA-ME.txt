@@ -1,0 +1,34 @@
+MEU PLANNER - como publicar (GitHub Pages, gratuito)
+
+1. Descompacte este ZIP (no iPhone: app Arquivos, toque no ZIP).
+2. Crie uma conta em github.com.
+3. Crie um repositório PÚBLICO chamado meu-planner.
+4. "Add file" > "Upload files" e envie TODOS os arquivos (soltos, não a pasta). Confirme em "Commit changes".
+5. Settings > Pages > Source: "Deploy from a branch" > branch main, pasta / (root) > Save.
+6. Após alguns minutos o endereço aparece: https://SEU-USUARIO.github.io/meu-planner/
+
+INSTALAR NO IPHONE
+Abra o endereço no Safari > Compartilhar > Adicionar à Tela de Início > Adicionar.
+Cadastre seus dados somente pelo ícone.
+
+BACKUP
+Botão "Backup" no topo > Salvar arquivo > Salvar em Arquivos (iCloud Drive).
+Os dados ficam só no aparelho. Não há sincronização.
+O código fica público no GitHub; seus dados não são enviados para lá.
+Nunca envie o arquivo de backup para o repositório.
+
+ATUALIZAR UMA VERSÃO JÁ PUBLICADA
+Faça um backup, envie TODOS os arquivos novos ao mesmo repositório (Add file > Upload files > Commit changes)
+e abra o app com internet (feche e abra de novo). Os dados continuam no aparelho.
+
+NOVO NA ETAPA 1
+Hoje: check-in de energia, Meu dia possível, três prioridades, cuidado do dia.
+O botão + na tela Hoje abre a captura rápida. O nome da saudação fica em Backup.
+
+TEMPO E FRASE DO DIA
+Na tela Hoje, toque em 'Usar minha localização' e permita, ou informe a cidade.
+Previsão: Open-Meteo, grátis para uso não comercial. O local não entra no backup.
+
+MEUS ESPACOS (na tela Hoje)
+Rituais, Em andamento, Casa, Momentos, Lista de vida, Meu futuro, Conquistas, Foco e Personalizar.
+Fotos ficam no aparelho e entram no backup. Lembretes aparecem ao abrir o app; nao ha notificacoes.

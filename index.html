@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meu Planner</title>
+<meta name="theme-color" content="#6b1426">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Meu Planner">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div><p id="sub" class="sub"></p><h1 id="title">Meu Planner</h1></div><button class="gear" data-act="go" data-to="ajustes">Backup</button></header>
+<div id="banner"></div>
+<main id="main"></main>
+<button class="fab" data-act="add" aria-label="Adicionar">+</button>
+<nav class="tabs" aria-label="Áreas"></nav>
+<div id="sheet" hidden></div>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script src="plan.js"></script>
+<script src="app.js"></script>
+<script src="extras.js"></script>
+<script src="spaces.js"></script>
+<script src="today.js"></script>
+</body>
+</html>
